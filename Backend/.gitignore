@@ -1,0 +1,21 @@
+# Environment & Credentials
+.env
+serviceAccountKey.json
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing scripts (chứa credentials, chỉ dùng local)
+get_test_token.py
+scripts/get_test_token.py
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
